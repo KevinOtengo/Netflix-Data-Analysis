@@ -70,31 +70,31 @@ Data Visualizations.
 
 1. Netflix Content Distribution.
 
-![Content Distribution](images/content_by_type.png)
+![Content Distribution](content_by_type.png)
 
 2. Movie Duration Distribution.
 
-![Movie Duration](images/Movie_duration.png)
+![Movie Duration](Movie_duration.png)
 
 3. Movies and TV Shows by Release Year.
 
-![Release Year](images/Movies%20&%20TV%20Shows_by_Release_Year.png)
+![Release Year](Movies%20&%20TV%20Shows_by_Release_Year.png)
 
 4. Top 10 Countries by Title Contributions.
 
-![Top countries](images/T10_countries_By_Title_Contributions.png)
+![Top countries](T10_countries_By_Title_Contributions.png)
 
 5. Netflix Titles by Release Year.
 
-![Netflix Titles](images/titles_by_release_year.png)
+![Netflix Titles](titles_by_release_year.png)
 
 6. TV Shows by Number of Seasons.
 
-![TV Shows Seasons](images/TV_Shows_by_Number_of_Seasons.png)
+![TV Shows Seasons](TV_Shows_by_Number_of_Seasons.png)
 
 7. TV Shows Duration Distribution.
 
-![TV Shows Duration](images/TV_Shows_duration.png)
+![TV Shows Duration](TV_Shows_duration.png)
 
 
 Author: Kevin Otengo
